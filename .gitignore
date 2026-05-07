@@ -1,0 +1,11 @@
+.env
+front/.env.local
+API/appsettings.json
+API/obj/
+API/bin/
+*.user
+.vs/
+node_modules/
+.next/
+*.tsbuildinfo
+API/.claude
